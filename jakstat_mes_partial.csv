@@ -1,0 +1,5 @@
+comparison,rho,95% CI (bootstrap over tumours),signature source
+JAK-STAT vs MES (raw),0.89,,mes_genes.txt (user-supplied signature)
+JAK-STAT vs macrophage markers,0.71,,mes_genes.txt (user-supplied signature)
+JAK-STAT vs MES | macrophage,0.8,0.62 to 0.90,mes_genes.txt (user-supplied signature)
+"same, tumour means removed",0.84,0.64 to 0.92,mes_genes.txt (user-supplied signature)

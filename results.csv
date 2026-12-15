@@ -1,0 +1,4 @@
+model,accuracy,balanced_accuracy
+baseline (most frequent),0.246,0.2
+logistic regression,0.893,0.886
+random forest,0.869,0.861
